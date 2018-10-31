@@ -1,4 +1,4 @@
-Welcome to the ThermoRawFileParser wiki!
-----------------------------------------
+Welcome to the ThermoRawFileParser!
+-----------------------------------
 
 
