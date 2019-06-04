@@ -4,6 +4,7 @@
 
 **Changes in ThermoRawFileParser 1.1.7 (Jun 4. 2019):**
 
+* reports the monoisotopic mass as precursor mass when available
 * fixed MS3 precursor scan not found
 * fixed wrong scan type annotation (centroid/profile) in mzML output
 * log file appender is commented out
