@@ -11,5 +11,6 @@
 * addition of --version argument
 * updated thermo library to version to 5.0.0.6
 * added extra log statement with the number of scans being processed
+* fixed max and min charge bug in json metadata output
 
 ----
