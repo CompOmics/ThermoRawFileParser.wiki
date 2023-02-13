@@ -27,7 +27,7 @@
 * Proper processing of empty RAW files
 > The program does not crash when empty (0 MS scans) file is provided [Issue 144](https://github.com/compomics/ThermoRawFileParser/issues/144)
 * Fixed a bug in handling isolation offset in mzML output
-> Isolation window borders account for isolation offset if it is used by the instrument
+>  If the isolation offset feature (isolation window shifted compared to the isolated mass) was used during the data acquisition, isolation window borders were calculated incorrectly
 * Refining OS exit codes reporting and "warning as error" key
 > The exit code now shows the number of errors encountered during processing, i.e. non-zero code indicates possible problems. If a key `-w` `--warningsAreErrors` is specified, the exit code is the number of warnings and errors (warnings still will be reported as warnings in the log) [Issue 140](https://github.com/compomics/ThermoRawFileParser/issues/140) Some of the error and warning messages have been rewritten
 * More logging levels
@@ -54,6 +54,8 @@
 > [Issue 117](https://github.com/compomics/ThermoRawFileParser/issues/117)
 * Metadata, format, and logging switches recognize both numeric and string values of parameters
 > It is possible to use both text representation (case-insensitive) and numeric representation for switches, i.e. `-f mzml` and `-f 1` are the same [Issue 121](https://github.com/compomics/ThermoRawFileParser/issues/121)
+* Support for isolation window offset
+>  Added support for isolation offset feature (isolation window shifted compared to the isolated mass) when it is used during the data acquisition
 
 ---
 
