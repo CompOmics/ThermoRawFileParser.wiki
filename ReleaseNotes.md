@@ -1,6 +1,21 @@
 # ReleaseNotes
 
 ---
+**Changes in ThermoRawFileParser 1.4.3 (September 15. 2023):**
+
+* Added support for Thermo Astral RAW files
+* Update Thermo .NET assemblies to version 5.0.0.93
+> These two changes allow for converting RAW files produced by Thermo Astral mass spectrometer
+* Added support for PRM files without MS1 (shout-out to @lazear, fixes [#163](https://github.com/compomics/ThermoRawFileParser/issues/163) [#164](https://github.com/compomics/ThermoRawFileParser/issues/164))
+> Files lacking MS1 scan completely (such as, for example, PRM runs) can be processed
+* Fix for negative values in isolation window (fixes [#162](https://github.com/compomics/ThermoRawFileParser/issues/162))
+> A bug that results in negative isolation width for some RAW files is fixed
+* Complete support for raw files without MS data (only for MzML and metadata output) (shout-out to @wolfgangcolsman, fixes [#157](https://github.com/compomics/ThermoRawFileParser/issues/157))
+> Files without MS data, for example, only UV chromatograms are supported. MzML and metadata outputs are supported, since MGF and Parquet contain only MS-related infromation
+* Added expected runtime to metadata output (shout-out to @wolfgangcolsman, fixes [#166](https://github.com/compomics/ThermoRawFileParser/issues/166))
+> New value `expected runtime` is added to metadata output
+
+---
 **Changes in ThermoRawFileParser 1.4.2 (February 11. 2023):**
 
 * Proper handling of precursors in decision tree methods from tribrids
