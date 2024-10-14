@@ -1,7 +1,7 @@
 # ReleaseNotes
 
 ---
-**Changes in ThermoRawFileParser 1.4.5 (May 14. 2024):**
+**Changes in ThermoRawFileParser 1.4.5 (Oct 14. 2024):**
 
 - Fixing CV annotations in PROXI format
 
