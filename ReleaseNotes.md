@@ -1,6 +1,11 @@
 # ReleaseNotes
 
 ---
+**Changes in ThermoRawFileParser 1.4.5 (May 14. 2024):**
+
+- Fixing CV annotations in PROXI format
+
+---
 **Changes in ThermoRawFileParser 1.4.4 (May 10. 2024):**
 
 - Speedup the processing of files when only some MS levels are written to the output (closes [#176](https://github.com/compomics/ThermoRawFileParser/issues/176))
